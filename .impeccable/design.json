@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-18T13:11:25+00:00",
-  "title": "Design System: SFX Board",
+  "title": "Design System: BadumTss",
   "extensions": {
     "colorMeta": {
       "bg": {
@@ -518,7 +518,7 @@
   ],
   "narrative": {
     "northStar": "The Straight-Played Console",
-    "overview": "SFX Board is the category standard for a soundboard and voice changer, played without irony: a left rail of navigation and favourites, a central grid you search live, a persistent right panel for the voice. It sits on the same shelf as Discord, Voicemod and Spotify desktop. It does that through neutrality rather than theatre: four close zinc greys stacked by tone, 1px rules, one violet that always means \"this is selected / this is playing / this is the action\", and a keyboard chip next to every hotkey-bound action.\n\nDensity is that of a working desktop app at 14px: 36px nav rows, 32px buttons, 116px sound tiles in an auto-fill grid, 8 to 12px gaps. Polish comes from alignment, complete states (hover, playing, loading, failed, capturing, empty, skeleton) and keyboard flow, not from ornament. The window is dark only and starts at 960×640.\n\nThe direction refuses themed costumes (no \"DJ booth\", no \"retro radio\") and the neon-gamer glow the category drifts to. Those refusals are user-confirmed: the user chose this direction on 2026-12-18 over the themed alternatives.",
+    "overview": "BadumTss is the category standard for a soundboard and voice changer, played without irony: a left rail of navigation and favourites, a central grid you search live, a persistent right panel for the voice. It sits on the same shelf as Discord, Voicemod and Spotify desktop. It does that through neutrality rather than theatre: four close zinc greys stacked by tone, 1px rules, one violet that always means \"this is selected / this is playing / this is the action\", and a keyboard chip next to every hotkey-bound action.\n\nDensity is that of a working desktop app at 14px: 36px nav rows, 32px buttons, 116px sound tiles in an auto-fill grid, 8 to 12px gaps. Polish comes from alignment, complete states (hover, playing, loading, failed, capturing, empty, skeleton) and keyboard flow, not from ornament. The window is dark only and starts at 960×640.\n\nThe direction refuses themed costumes (no \"DJ booth\", no \"retro radio\") and the neon-gamer glow the category drifts to. Those refusals are user-confirmed: the user chose this direction on 2026-12-18 over the themed alternatives.",
     "keyCharacteristics": [
       "Dark only; tonal layering of zinc greys, no resting shadows.",
       "One violet accent (#8b5cf6) reserved for selection, playback and the primary action.",

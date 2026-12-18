@@ -1,11 +1,11 @@
 [package]
-name = "sfx-board"
+name = "badumtss"
 version = "0.1.0"
 edition = "2024"
 description = "Soundboard + voice changer for voice calls"
 
 [lib]
-name = "sfx_board_lib"
+name = "badumtss_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

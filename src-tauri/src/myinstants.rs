@@ -29,7 +29,7 @@ fn client() -> &'static reqwest::blocking::Client {
     static C: OnceLock<reqwest::blocking::Client> = OnceLock::new();
     C.get_or_init(|| {
         reqwest::blocking::Client::builder()
-            .user_agent("Mozilla/5.0 (SfxBoard desktop)")
+            .user_agent("Mozilla/5.0 (BadumTss desktop)")
             .timeout(Duration::from_secs(15))
             .build()
             .expect("http client")
@@ -131,7 +131,7 @@ mod tests {
         assert!(r.len() > 5, "poucos resultados: {}", r.len());
         let trending = search("", 1).expect("em alta");
         assert!(!trending.is_empty());
-        let dir = std::env::temp_dir().join("sfx-board-test");
+        let dir = std::env::temp_dir().join("badumtss-test");
         let path = download(&r[0], &dir).expect("download");
         assert!(std::fs::metadata(&path).unwrap().len() > 1000);
         let snd = crate::audio::decode_file(&path).expect("decode");

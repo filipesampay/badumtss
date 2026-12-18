@@ -1,4 +1,4 @@
-# SFX Board
+# BadumTss
 
 Soundboard + modulador de voz para calls com os amigos (Discord, voice chat de jogo).
 Busca sons ao vivo no [MyInstants](https://www.myinstants.com/pt/index/br/), toca com um clique ou atalho global e muda sua voz (Robô, Feminina) em tempo real.
@@ -13,14 +13,14 @@ microfone ─► efeito de voz ─► + sons ─► microfone virtual ─► Dis
 ```
 
 Discord e jogos só escutam **dispositivos de entrada**. Não existe jeito de "injetar" áudio no
-microfone de outro app sem um dispositivo virtual. O SFX Board mixa seu mic com os efeitos e
+microfone de outro app sem um dispositivo virtual. O BadumTss mixa seu mic com os efeitos e
 toca tudo num **cabo virtual**, que você escolhe como microfone no Discord:
 
 | Sistema | Microfone virtual | No Discord, escolha |
 |---|---|---|
 | Windows | [VB-CABLE](https://vb-audio.com/Cable/) (o instalador `.exe` oferece instalar) | `CABLE Output` |
 | macOS | [BlackHole 2ch](https://existential.audio/blackhole/) | `BlackHole 2ch` |
-| Linux | criado pelo próprio app (PulseAudio/PipeWire) | `SFX_Mic` |
+| Linux | criado pelo próprio app (PulseAudio/PipeWire) | `BadumTss_Mic` |
 
 Desligue a **supressão de ruído** do Discord (Krisp): ela trata os efeitos como ruído e apaga.
 

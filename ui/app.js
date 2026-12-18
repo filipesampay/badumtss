@@ -306,7 +306,7 @@ const SETUP = {
   windows: {
     title: "Microfone virtual: VB-CABLE",
     steps: [
-      "Instale o <b>VB-CABLE</b> (gratuito) e reinicie o SFX Board.",
+      "Instale o <b>VB-CABLE</b> (gratuito) e reinicie o BadumTss.",
       "Abaixo, em <b>Saída para a chamada</b>, escolha <b>CABLE Input</b>.",
       "No Discord: Configurações › Voz e vídeo › Dispositivo de entrada: <b>CABLE Output</b>. Nos jogos, a mesma coisa no microfone.",
       "Desligue a <b>supressão de ruído</b> do Discord (Krisp), senão ela apaga os efeitos.",
@@ -317,7 +317,7 @@ const SETUP = {
   macos: {
     title: "Microfone virtual: BlackHole",
     steps: [
-      "Instale o <b>BlackHole 2ch</b> (gratuito) e reinicie o SFX Board.",
+      "Instale o <b>BlackHole 2ch</b> (gratuito) e reinicie o BadumTss.",
       "Abaixo, em <b>Saída para a chamada</b>, escolha <b>BlackHole 2ch</b>.",
       "No Discord: Configurações › Voz e vídeo › Dispositivo de entrada: <b>BlackHole 2ch</b>.",
       "Desligue a <b>supressão de ruído</b> do Discord (Krisp), senão ela apaga os efeitos.",
@@ -328,8 +328,8 @@ const SETUP = {
   linux: {
     title: "Microfone virtual (PulseAudio / PipeWire)",
     steps: [
-      "Clique em <b>Criar microfone virtual</b>: o app cria a saída <b>SFX_Sink</b> e o microfone <b>SFX_Mic</b>.",
-      "No Discord: Configurações › Voz e vídeo › Dispositivo de entrada: <b>SFX_Mic</b>.",
+      "Clique em <b>Criar microfone virtual</b>: o app cria a saída <b>BadumTss_Sink</b> e o microfone <b>BadumTss_Mic</b>.",
+      "No Discord: Configurações › Voz e vídeo › Dispositivo de entrada: <b>BadumTss_Mic</b>.",
       "Desligue a <b>supressão de ruído</b> do Discord (Krisp), senão ela apaga os efeitos.",
     ],
     action: "Criar microfone virtual",
@@ -497,7 +497,7 @@ document.addEventListener(
     if (!accel) return;
     const hasMod = /\+/.test(accel);
     const fkey = /^F\d+$|^Numpad/.test(e.code);
-    if (!hasMod && !fkey) toast("Dica: sem Ctrl/Alt/Shift a tecla fica presa só para o SFX Board.", false);
+    if (!hasMod && !fkey) toast("Dica: sem Ctrl/Alt/Shift a tecla fica presa só para o BadumTss.", false);
     saveHotkey(S.capture, accel);
   },
   true
@@ -644,7 +644,7 @@ document.addEventListener("click", async (e) => {
     try {
       S.snap = await api.invoke("create_virtual_mic");
       renderAll();
-      toast("Microfone virtual criado: escolha SFX_Mic no Discord.");
+      toast("Microfone virtual criado: escolha BadumTss_Mic no Discord.");
     } catch (err) {
       fail(err);
     }

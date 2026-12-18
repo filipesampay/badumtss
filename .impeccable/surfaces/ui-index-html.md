@@ -7,7 +7,7 @@ related_targets: []
 
 # Surface: main window (ui/index.html)
 
-Scope: the whole desktop window of SFX Board. Mode: Operate.
+Scope: the whole desktop window of BadumTss. Mode: Operate.
 Audience/job: people in voice calls who fire meme sounds and voice effects; mixed use (global hotkeys while hidden, window open to hunt sounds). Must handle first-run setup of the virtual cable.
 Constraints: dark only, minimalist line icons, Tauri webview (no remote fonts/CSP self only), window from 960x640 up.
 Quality bar: Discord, Voicemod, Spotify desktop.

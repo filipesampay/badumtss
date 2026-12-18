@@ -58,11 +58,11 @@ impl Default for Config {
 }
 
 fn dirs() -> Option<directories::ProjectDirs> {
-    directories::ProjectDirs::from("dev", "sfxboard", "SFX Board")
+    directories::ProjectDirs::from("dev", "badumtss", "BadumTss")
 }
 
 pub fn config_path() -> PathBuf {
-    dirs().map(|d| d.config_dir().join("config.json")).unwrap_or_else(|| PathBuf::from("sfx-board-config.json"))
+    dirs().map(|d| d.config_dir().join("config.json")).unwrap_or_else(|| PathBuf::from("badumtss-config.json"))
 }
 
 pub fn cache_dir() -> PathBuf {

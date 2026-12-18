@@ -58,7 +58,7 @@ jobs:
           tauriScript: npx --yes @tauri-apps/cli@^2
           projectPath: .
           tagName: ${{ github.ref_type == 'tag' && github.ref_name || 'v__VERSION__' }}
-          releaseName: "SFX Board ${{ github.ref_type == 'tag' && github.ref_name || 'v__VERSION__' }}"
+          releaseName: "BadumTss ${{ github.ref_type == 'tag' && github.ref_name || 'v__VERSION__' }}"
           releaseBody: |
             **Windows:** baixe o `.exe` (o instalador oferece instalar o VB-CABLE, o microfone virtual).
             **macOS:** baixe o `.dmg` e instale o [BlackHole 2ch](https://existential.audio/blackhole/).

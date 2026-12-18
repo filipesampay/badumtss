@@ -1,7 +1,7 @@
 //! Processa um WAV mono 16-bit com os efeitos de voz e grava as versões.
 //! Uso: cargo run --example voice_demo -- entrada.wav pasta_saida
 
-use sfx_board_lib::dsp::{VoiceFx, VoiceMode, VoiceParams};
+use badumtss_lib::dsp::{VoiceFx, VoiceMode, VoiceParams};
 
 fn read_wav(path: &str) -> (Vec<f32>, u32) {
     let b = std::fs::read(path).expect("ler wav");

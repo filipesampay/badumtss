@@ -1,7 +1,7 @@
 //! Motor de áudio.
 //!
 //!   microfone ──► ring ──► [reamostra] ──► efeito de voz ──► + SFX ──► saída "microfone virtual"
-//!                                                   │                     (VB-Cable / BlackHole / SFX_Sink)
+//!                                                   │                     (VB-Cable / BlackHole / BadumTss_Sink)
 //!                                                   └──► ring ──► + SFX ──► monitor (seus fones)
 //!
 //! Discord / jogo escutam o dispositivo virtual como se fosse um microfone.
@@ -31,7 +31,7 @@ pub struct DeviceInfo {
 
 pub fn host() -> cpal::Host {
     // No Linux preferimos o PulseAudio (funciona também sobre PipeWire): os "sinks"
-    // aparecem pelo nome, inclusive o SFX_Sink criado pelo app.
+    // aparecem pelo nome, inclusive o BadumTss_Sink criado pelo app.
     #[cfg(target_os = "linux")]
     {
         if let Ok(h) = cpal::host_from_id(cpal::HostId::PulseAudio) {
@@ -63,7 +63,7 @@ pub fn default_output() -> Option<DeviceInfo> {
     host().default_output_device().and_then(|d| describe(&d))
 }
 
-const VIRTUAL_HINTS: &[&str] = &["cable input", "vb-audio", "voicemeeter input", "blackhole", "sfx_sink", "sfx board", "loopback"];
+const VIRTUAL_HINTS: &[&str] = &["cable input", "vb-audio", "voicemeeter input", "blackhole", "badumtss", "loopback"];
 
 pub fn is_virtual(name: &str) -> bool {
     let n = name.to_lowercase();
@@ -85,7 +85,7 @@ fn find_device(id: &str, input: bool) -> Option<Device> {
     devs.into_iter().find(|d| d.id().map(|i| i.to_string() == id).unwrap_or(false))
 }
 
-/// Linux: cria um sink nulo + uma fonte remapeada (aparece como microfone "SFX_Mic").
+/// Linux: cria um sink nulo + uma fonte remapeada (aparece como microfone "BadumTss_Mic").
 #[cfg(target_os = "linux")]
 pub fn create_linux_virtual_mic() -> Result<String> {
     use std::process::Command;
@@ -97,25 +97,25 @@ pub fn create_linux_virtual_mic() -> Result<String> {
         Ok(String::from_utf8_lossy(&o.stdout).to_string())
     };
     let sinks = run(&["list", "short", "sinks"])?;
-    if !sinks.contains("sfx_board_sink") {
+    if !sinks.contains("badumtss_sink") {
         run(&[
             "load-module",
             "module-null-sink",
-            "sink_name=sfx_board_sink",
-            "sink_properties=device.description=SFX_Sink",
+            "sink_name=badumtss_sink",
+            "sink_properties=device.description=BadumTss_Sink",
         ])?;
     }
     let sources = run(&["list", "short", "sources"])?;
-    if !sources.contains("sfx_board_mic") {
+    if !sources.contains("badumtss_mic") {
         run(&[
             "load-module",
             "module-remap-source",
-            "master=sfx_board_sink.monitor",
-            "source_name=sfx_board_mic",
-            "source_properties=device.description=SFX_Mic",
+            "master=badumtss_sink.monitor",
+            "source_name=badumtss_mic",
+            "source_properties=device.description=BadumTss_Mic",
         ])?;
     }
-    Ok("Pronto: o app toca em \"SFX_Sink\" e no Discord você escolhe \"SFX_Mic\" como microfone.".into())
+    Ok("Pronto: o app toca em \"BadumTss_Sink\" e no Discord você escolhe \"BadumTss_Mic\" como microfone.".into())
 }
 
 // ───────────────────────── sons ─────────────────────────

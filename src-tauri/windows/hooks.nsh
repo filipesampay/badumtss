@@ -1,4 +1,4 @@
-; Hooks do instalador NSIS do SFX Board.
+; Hooks do instalador NSIS do BadumTss.
 ; Depois de copiar o app, oferece instalar o VB-CABLE (microfone virtual), que vem
 ; empacotado em $INSTDIR\vbcable. VB-CABLE é donationware da VB-Audio Software
 ; (https://vb-cable.com) e pode ser distribuído junto, citando a origem.
@@ -18,7 +18,7 @@
 
     ${If} $R9 == "0"
     ${AndIf} ${FileExists} "$INSTDIR\vbcable\VBCABLE_Setup_x64.exe"
-      MessageBox MB_YESNO|MB_ICONQUESTION "Instalar o VB-CABLE agora?$\r$\n$\r$\nEle cria o microfone virtual que o Discord e os jogos usam para ouvir os efeitos do SFX Board.$\r$\n$\r$\nVB-CABLE é donationware da VB-Audio Software (vb-cable.com). Ao instalar, você aceita a licença dele." /SD IDYES IDNO sfx_vbcable_skip
+      MessageBox MB_YESNO|MB_ICONQUESTION "Instalar o VB-CABLE agora?$\r$\n$\r$\nEle cria o microfone virtual que o Discord e os jogos usam para ouvir os efeitos do BadumTss.$\r$\n$\r$\nVB-CABLE é donationware da VB-Audio Software (vb-cable.com). Ao instalar, você aceita a licença dele." /SD IDYES IDNO sfx_vbcable_skip
         DetailPrint "Instalando VB-CABLE..."
         ExecWait '"$INSTDIR\vbcable\VBCABLE_Setup_x64.exe" -i -h' $0
         DetailPrint "VB-CABLE: código de saída $0"

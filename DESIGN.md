@@ -1,5 +1,5 @@
 ---
-name: SFX Board
+name: BadumTss
 description: Dark desktop soundboard and voice changer whose polish comes from alignment, states and keyboard flow.
 colors:
   bg: "#16161a"
@@ -162,13 +162,13 @@ components:
     padding: "20px"
 ---
 
-# Design System: SFX Board
+# Design System: BadumTss
 
 ## Overview
 
 **Creative North Star: "The Straight-Played Console"**
 
-SFX Board is the category standard for a soundboard and voice changer, played without irony: a left rail of navigation and favourites, a central grid you search live, a persistent right panel for the voice. It sits on the same shelf as Discord, Voicemod and Spotify desktop. It does that through neutrality rather than theatre: four close zinc greys stacked by tone, 1px rules, one violet that always means "this is selected / this is playing / this is the action", and a keyboard chip next to every hotkey-bound action.
+BadumTss is the category standard for a soundboard and voice changer, played without irony: a left rail of navigation and favourites, a central grid you search live, a persistent right panel for the voice. It sits on the same shelf as Discord, Voicemod and Spotify desktop. It does that through neutrality rather than theatre: four close zinc greys stacked by tone, 1px rules, one violet that always means "this is selected / this is playing / this is the action", and a keyboard chip next to every hotkey-bound action.
 
 Density is that of a working desktop app at 14px: 36px nav rows, 32px buttons, 116px sound tiles in an auto-fill grid, 8 to 12px gaps. Polish comes from alignment, complete states (hover, playing, loading, failed, capturing, empty, skeleton) and keyboard flow, not from ornament. The window is dark only and starts at 960×640.
 

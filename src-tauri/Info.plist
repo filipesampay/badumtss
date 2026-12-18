@@ -3,6 +3,6 @@
 <plist version="1.0">
 <dict>
   <key>NSMicrophoneUsageDescription</key>
-  <string>O SFX Board usa o microfone para mixar sua voz com os efeitos e mandar para o microfone virtual.</string>
+  <string>O BadumTss usa o microfone para mixar sua voz com os efeitos e mandar para o microfone virtual.</string>
 </dict>
 </plist>

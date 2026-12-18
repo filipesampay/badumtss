@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    sfx_board_lib::run()
+    badumtss_lib::run()
 }

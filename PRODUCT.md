@@ -36,7 +36,7 @@ Live, real-time search of the whole MyInstants catalogue (meme sounds, strong Br
 - Sound effects: live search of MyInstants (no public API; HTML scraping of search/index pages), click to play, favorites ("Meus sons") with per-sound global hotkey toggling play/stop. Stop-all action with hotkey.
 - Devices: microphone, virtual output, monitor (own headphones); volumes for mic, effects, monitor; option to hear own voice; mic level meter.
 - Global hotkeys do not work on Linux Wayland (X11 only).
-- Product name: undecided (working name "SFX Board").
+- Product name: BadumTss (ba-dum-tss, the rimshot after a bad joke).
 
 ## Brand Commitments
 
