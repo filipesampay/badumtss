@@ -1,0 +1,10 @@
+/src-tauri/target
+/src-tauri/gen/schemas
+.DS_Store
+.impeccable/live/
+/src-tauri/vbcable
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/decision-payload.json
+.impeccable/sketch-brief.md

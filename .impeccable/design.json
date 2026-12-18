@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T13:11:25+00:00",
+  "title": "Design System: SFX Board",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "oklch(20.2% 0.008 286)",
+        "tonalRamp": [
+          "oklch(15% 0.008 286)",
+          "oklch(25% 0.008 286)",
+          "oklch(35% 0.008 286)",
+          "oklch(45% 0.008 286)",
+          "oklch(55% 0.008 286)",
+          "oklch(65% 0.008 286)",
+          "oklch(80% 0.008 286)",
+          "oklch(95% 0.008 286)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Rail",
+        "canonical": "oklch(22.9% 0.010 286)",
+        "tonalRamp": [
+          "oklch(15% 0.010 286)",
+          "oklch(25% 0.010 286)",
+          "oklch(35% 0.010 286)",
+          "oklch(45% 0.010 286)",
+          "oklch(55% 0.010 286)",
+          "oklch(65% 0.010 286)",
+          "oklch(80% 0.010 286)",
+          "oklch(95% 0.010 286)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Tile Grey",
+        "canonical": "oklch(25.9% 0.011 286)",
+        "tonalRamp": [
+          "oklch(15% 0.011 286)",
+          "oklch(25% 0.011 286)",
+          "oklch(35% 0.011 286)",
+          "oklch(45% 0.011 286)",
+          "oklch(55% 0.011 286)",
+          "oklch(65% 0.011 286)",
+          "oklch(80% 0.011 286)",
+          "oklch(95% 0.011 286)"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover Grey",
+        "canonical": "oklch(28.3% 0.011 286)",
+        "tonalRamp": [
+          "oklch(15% 0.011 286)",
+          "oklch(25% 0.011 286)",
+          "oklch(35% 0.011 286)",
+          "oklch(45% 0.011 286)",
+          "oklch(55% 0.011 286)",
+          "oklch(65% 0.011 286)",
+          "oklch(80% 0.011 286)",
+          "oklch(95% 0.011 286)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(30.4% 0.014 286)",
+        "tonalRamp": [
+          "oklch(15% 0.014 286)",
+          "oklch(25% 0.014 286)",
+          "oklch(35% 0.014 286)",
+          "oklch(45% 0.014 286)",
+          "oklch(55% 0.014 286)",
+          "oklch(65% 0.014 286)",
+          "oklch(80% 0.014 286)",
+          "oklch(95% 0.014 286)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "oklch(36.4% 0.017 286)",
+        "tonalRamp": [
+          "oklch(15% 0.017 286)",
+          "oklch(25% 0.017 286)",
+          "oklch(35% 0.017 286)",
+          "oklch(45% 0.017 286)",
+          "oklch(55% 0.017 286)",
+          "oklch(65% 0.017 286)",
+          "oklch(80% 0.017 286)",
+          "oklch(95% 0.017 286)"
+        ]
+      },
+      "control-off": {
+        "role": "neutral",
+        "displayName": "Off Track",
+        "canonical": "oklch(41.3% 0.018 286)",
+        "tonalRamp": [
+          "oklch(15% 0.018 286)",
+          "oklch(25% 0.018 286)",
+          "oklch(35% 0.018 286)",
+          "oklch(45% 0.018 286)",
+          "oklch(55% 0.018 286)",
+          "oklch(65% 0.018 286)",
+          "oklch(80% 0.018 286)",
+          "oklch(95% 0.018 286)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Session Violet",
+        "canonical": "oklch(60.6% 0.219 293)",
+        "tonalRamp": [
+          "oklch(15% 0.200 293)",
+          "oklch(25% 0.200 293)",
+          "oklch(35% 0.219 293)",
+          "oklch(45% 0.219 293)",
+          "oklch(55% 0.219 293)",
+          "oklch(65% 0.219 293)",
+          "oklch(80% 0.219 293)",
+          "oklch(95% 0.200 293)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Pressed Violet",
+        "canonical": "oklch(56.9% 0.228 290)",
+        "tonalRamp": [
+          "oklch(15% 0.200 290)",
+          "oklch(25% 0.200 290)",
+          "oklch(35% 0.228 290)",
+          "oklch(45% 0.228 290)",
+          "oklch(55% 0.228 290)",
+          "oklch(65% 0.228 290)",
+          "oklch(80% 0.228 290)",
+          "oklch(95% 0.200 290)"
+        ]
+      },
+      "accent-text": {
+        "role": "primary",
+        "displayName": "Lavender Text",
+        "canonical": "oklch(81.1% 0.101 294)",
+        "tonalRamp": [
+          "oklch(15% 0.101 294)",
+          "oklch(25% 0.101 294)",
+          "oklch(35% 0.101 294)",
+          "oklch(45% 0.101 294)",
+          "oklch(55% 0.101 294)",
+          "oklch(65% 0.101 294)",
+          "oklch(80% 0.101 294)",
+          "oklch(95% 0.101 294)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Zinc White",
+        "canonical": "oklch(96.7% 0.001 286)",
+        "tonalRamp": [
+          "oklch(15% 0.001 286)",
+          "oklch(25% 0.001 286)",
+          "oklch(35% 0.001 286)",
+          "oklch(45% 0.001 286)",
+          "oklch(55% 0.001 286)",
+          "oklch(65% 0.001 286)",
+          "oklch(80% 0.001 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Pure White",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(25% 0.000 90)",
+          "oklch(35% 0.000 90)",
+          "oklch(45% 0.000 90)",
+          "oklch(55% 0.000 90)",
+          "oklch(65% 0.000 90)",
+          "oklch(80% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Zinc Mid",
+        "canonical": "oklch(71.2% 0.013 286)",
+        "tonalRamp": [
+          "oklch(15% 0.013 286)",
+          "oklch(25% 0.013 286)",
+          "oklch(35% 0.013 286)",
+          "oklch(45% 0.013 286)",
+          "oklch(55% 0.013 286)",
+          "oklch(65% 0.013 286)",
+          "oklch(80% 0.013 286)",
+          "oklch(95% 0.013 286)"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Zinc Low",
+        "canonical": "oklch(64.0% 0.015 286)",
+        "tonalRamp": [
+          "oklch(15% 0.015 286)",
+          "oklch(25% 0.015 286)",
+          "oklch(35% 0.015 286)",
+          "oklch(45% 0.015 286)",
+          "oklch(55% 0.015 286)",
+          "oklch(65% 0.015 286)",
+          "oklch(80% 0.015 286)",
+          "oklch(95% 0.015 286)"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "Signal Green",
+        "canonical": "oklch(72.3% 0.192 150)",
+        "tonalRamp": [
+          "oklch(15% 0.192 150)",
+          "oklch(25% 0.192 150)",
+          "oklch(35% 0.192 150)",
+          "oklch(45% 0.192 150)",
+          "oklch(55% 0.192 150)",
+          "oklch(65% 0.192 150)",
+          "oklch(80% 0.192 150)",
+          "oklch(95% 0.192 150)"
+        ]
+      },
+      "warn": {
+        "role": "status",
+        "displayName": "Amber",
+        "canonical": "oklch(79.5% 0.162 86)",
+        "tonalRamp": [
+          "oklch(15% 0.162 86)",
+          "oklch(25% 0.162 86)",
+          "oklch(35% 0.162 86)",
+          "oklch(45% 0.162 86)",
+          "oklch(55% 0.162 86)",
+          "oklch(65% 0.162 86)",
+          "oklch(80% 0.162 86)",
+          "oklch(95% 0.162 86)"
+        ]
+      },
+      "warn-text": {
+        "role": "status",
+        "displayName": "Amber Text",
+        "canonical": "oklch(92.4% 0.115 96)",
+        "tonalRamp": [
+          "oklch(15% 0.115 96)",
+          "oklch(25% 0.115 96)",
+          "oklch(35% 0.115 96)",
+          "oklch(45% 0.115 96)",
+          "oklch(55% 0.115 96)",
+          "oklch(65% 0.115 96)",
+          "oklch(80% 0.115 96)",
+          "oklch(95% 0.115 96)"
+        ]
+      },
+      "bad": {
+        "role": "status",
+        "displayName": "Stop Red",
+        "canonical": "oklch(63.7% 0.208 25)",
+        "tonalRamp": [
+          "oklch(15% 0.200 25)",
+          "oklch(25% 0.200 25)",
+          "oklch(35% 0.208 25)",
+          "oklch(45% 0.208 25)",
+          "oklch(55% 0.208 25)",
+          "oklch(65% 0.208 25)",
+          "oklch(80% 0.208 25)",
+          "oklch(95% 0.200 25)"
+        ]
+      },
+      "bad-text": {
+        "role": "status",
+        "displayName": "Pink Text",
+        "canonical": "oklch(80.8% 0.103 20)",
+        "tonalRamp": [
+          "oklch(15% 0.103 20)",
+          "oklch(25% 0.103 20)",
+          "oklch(35% 0.103 20)",
+          "oklch(45% 0.103 20)",
+          "oklch(55% 0.103 20)",
+          "oklch(65% 0.103 20)",
+          "oklch(80% 0.103 20)",
+          "oklch(95% 0.103 20)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Violet Wash",
+        "canonical": "rgba(139, 92, 246, 0.14)",
+        "tonalRamp": [
+          "oklch(15% 0.200 293)",
+          "oklch(25% 0.200 293)",
+          "oklch(35% 0.219 293)",
+          "oklch(45% 0.219 293)",
+          "oklch(55% 0.219 293)",
+          "oklch(65% 0.219 293)",
+          "oklch(80% 0.219 293)",
+          "oklch(95% 0.200 293)"
+        ]
+      },
+      "accent-line": {
+        "role": "primary",
+        "displayName": "Violet Rule",
+        "canonical": "rgba(139, 92, 246, 0.42)",
+        "tonalRamp": [
+          "oklch(15% 0.200 293)",
+          "oklch(25% 0.200 293)",
+          "oklch(35% 0.219 293)",
+          "oklch(45% 0.219 293)",
+          "oklch(55% 0.219 293)",
+          "oklch(65% 0.219 293)",
+          "oklch(80% 0.219 293)",
+          "oklch(95% 0.200 293)"
+        ]
+      },
+      "bad-soft": {
+        "role": "status",
+        "displayName": "Red Wash",
+        "canonical": "rgba(239, 68, 68, 0.1)",
+        "tonalRamp": [
+          "oklch(15% 0.200 25)",
+          "oklch(25% 0.200 25)",
+          "oklch(35% 0.208 25)",
+          "oklch(45% 0.208 25)",
+          "oklch(55% 0.208 25)",
+          "oklch(65% 0.208 25)",
+          "oklch(80% 0.208 25)",
+          "oklch(95% 0.200 25)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One view heading per screen."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Voice panel and settings card headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base 14px text; tnum and cv11 on globally."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Buttons, form rows, toggles, table cells, helper text."
+      },
+      "tile-title": {
+        "displayName": "Tile title",
+        "purpose": "Sound tile titles, clamped to three lines."
+      },
+      "label": {
+        "displayName": "Group label",
+        "purpose": "Uppercase tracked label for control clusters in rails and table headers; never a kicker."
+      },
+      "kbd": {
+        "displayName": "Kbd",
+        "purpose": "Hotkey chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "toast-lift",
+        "value": "0 8px 24px rgba(0, 0, 0, 0.45)",
+        "purpose": "The only floating layer, the toast."
+      },
+      {
+        "name": "thumb-lift",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.5)",
+        "purpose": "White slider thumb."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgba(139, 92, 246, 0.18)",
+        "purpose": "Focused search field and selects (0.5 alpha on slider thumb)."
+      },
+      {
+        "name": "fired-flash",
+        "value": "inset 0 0 0 1px #8b5cf6 → transparent, 0.9s ease-out",
+        "purpose": "Favourite row when its hotkey fires while hidden."
+      }
+    ],
+    "motion": [
+      {
+        "name": "progress-sweep",
+        "value": "linear, width set per animation frame from playback position",
+        "purpose": "The one content motion: tile bottom line and favourite progress bar."
+      },
+      {
+        "name": "state-fast",
+        "value": "120ms",
+        "purpose": "Tile and button colour/border transitions."
+      },
+      {
+        "name": "state",
+        "value": "150ms",
+        "purpose": "Field focus, switch slide."
+      },
+      {
+        "name": "toast-rise",
+        "value": "200ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Toast opacity and 8px rise."
+      },
+      {
+        "name": "capture-pulse",
+        "value": "1.2s ease-in-out infinite",
+        "purpose": "Kbd chip border while capturing a hotkey."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all durations → 0.001ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "min-window",
+        "value": "960px × 640px"
+      },
+      {
+        "name": "compact",
+        "value": "max-width: 1180px"
+      },
+      {
+        "name": "narrow",
+        "value": "max-width: 1040px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default grey action button; hover steps one grey up.",
+      "html": "<button class=\"ds-btn\">Carregar mais</button>",
+      "css": ".ds-btn { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line, #2e2e36); background: var(--card, #232329); color: var(--text, #f4f4f5); font-weight: 500; font-size: 13px; cursor: pointer; transition: background-color .12s, border-color .12s; } .ds-btn:hover { background: var(--hover, #29292f); border-color: var(--line-strong, #3d3d47); } .ds-btn:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; } .ds-btn:disabled { opacity: .5; cursor: default; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid violet; one per form (Aplicar).",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Aplicar</button>",
+      "css": ".ds-btn { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line, #2e2e36); background: var(--card, #232329); color: var(--text, #f4f4f5); font-weight: 500; font-size: 13px; cursor: pointer; transition: background-color .12s, border-color .12s; } .ds-btn:hover { background: var(--hover, #29292f); border-color: var(--line-strong, #3d3d47); } .ds-btn:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; } .ds-btn:disabled { opacity: .5; cursor: default; } .ds-btn-primary { background: var(--accent, #8b5cf6); border-color: var(--accent, #8b5cf6); color: #fff; } .ds-btn-primary:hover { background: #7c4ff0; border-color: #7c4ff0; }"
+    },
+    {
+      "name": "Stop-all Button",
+      "kind": "button",
+      "refersTo": "button-stop",
+      "description": "The only red control: stops every sound, shows its hotkey.",
+      "html": "<button class=\"ds-btn ds-btn-stop\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/></svg>Parar tudo<kbd class=\"ds-kbd\">Ctrl+Shift+Espaço</kbd></button>",
+      "css": ".ds-btn { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line, #2e2e36); background: var(--card, #232329); color: var(--text, #f4f4f5); font-weight: 500; font-size: 13px; cursor: pointer; transition: background-color .12s, border-color .12s; } .ds-btn:hover { background: var(--hover, #29292f); border-color: var(--line-strong, #3d3d47); } .ds-btn:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; } .ds-btn:disabled { opacity: .5; cursor: default; } .ds-kbd { font: 500 11px/16px Inter, sans-serif; font-feature-settings: 'tnum' 1; color: var(--muted, #a1a1aa); background: var(--bg, #16161a); border: 1px solid var(--line, #2e2e36); border-radius: 6px; padding: 1px 6px; white-space: nowrap; } .ds-btn-stop { border-color: rgba(239,68,68,.35); background: rgba(239,68,68,.1); color: var(--bad-text, #fca5a5); } .ds-btn-stop:hover { background: rgba(239,68,68,.18); } .ds-btn-stop .ds-kbd { color: var(--bad-text, #fca5a5); border-color: rgba(239,68,68,.3); background: transparent; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Live MyInstants search with Ctrl+K chip and violet focus halo.",
+      "html": "<label class=\"ds-field\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M20 20l-4.2-4.2\"/></svg><input placeholder=\"Buscar sons no MyInstants\"><kbd class=\"ds-kbd\">Ctrl+K</kbd></label>",
+      "css": ".ds-kbd { font: 500 11px/16px Inter, sans-serif; font-feature-settings: 'tnum' 1; color: var(--muted, #a1a1aa); background: var(--bg, #16161a); border: 1px solid var(--line, #2e2e36); border-radius: 6px; padding: 1px 6px; white-space: nowrap; } .ds-field { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; display: flex; align-items: center; gap: 8px; width: 420px; height: 40px; padding: 0 12px; border-radius: 8px; background: var(--card, #232329); border: 1px solid var(--line, #2e2e36); color: var(--muted, #a1a1aa); font-size: 14px; transition: border-color .15s, box-shadow .15s; } .ds-field:focus-within { border-color: var(--accent, #8b5cf6); box-shadow: 0 0 0 3px rgba(139,92,246,.18); } .ds-field input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; outline: 0; color: var(--text, #f4f4f5); font: inherit; caret-color: var(--accent, #8b5cf6); } .ds-field input::placeholder { color: var(--faint, #8b8b95); } .ds-field .ds-kbd { background: transparent; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Sidebar rows; current page is Tile Grey with a violet icon.",
+      "html": "<nav class=\"ds-nav\"><button class=\"ds-nav-item\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"6.5\" height=\"6.5\" rx=\"1.5\"/><rect x=\"13.5\" y=\"4\" width=\"6.5\" height=\"6.5\" rx=\"1.5\"/><rect x=\"4\" y=\"13.5\" width=\"6.5\" height=\"6.5\" rx=\"1.5\"/><rect x=\"13.5\" y=\"13.5\" width=\"6.5\" height=\"6.5\" rx=\"1.5\"/></svg>Soundboard</button><button class=\"ds-nav-item\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 10h.01M11 10h.01M15 10h.01M8 14h8\"/></svg>Atalhos<span class=\"ds-count\">9</span></button></nav>",
+      "css": ".ds-nav { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; width: 216px; padding: 12px; background: var(--rail, #1c1c21); display: flex; flex-direction: column; } .ds-nav-item { display: flex; align-items: center; gap: 12px; height: 36px; padding: 0 10px; border-radius: 8px; color: var(--muted, #a1a1aa); font: 500 14px/20px Inter, sans-serif; background: none; border: 0; width: 100%; text-align: left; cursor: pointer; } .ds-nav-item:hover { background: var(--hover, #29292f); color: var(--text, #f4f4f5); } .ds-nav-item:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; } .ds-nav-item[aria-current=page] { background: var(--card, #232329); color: var(--text, #f4f4f5); } .ds-nav-item[aria-current=page] svg { color: var(--accent, #8b5cf6); } .ds-count { margin-left: auto; font-size: 12px; color: var(--faint, #8b8b95); }"
+    },
+    {
+      "name": "Sound Tile",
+      "kind": "card",
+      "refersTo": "sound-tile",
+      "description": "Grid cell for one MyInstants sound; play disc tinted by the sound's own colour.",
+      "html": "<div class=\"ds-tile\" style=\"--c:#b91c1c\" tabindex=\"0\"><h3>Ovo do Leão (Estourado+Eco)</h3><button class=\"ds-star\" aria-pressed=\"false\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z\"/></svg></button><div class=\"ds-row\"><span class=\"ds-pb\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4.5v15l12.5-7.5z\"/></svg></span><span></span></div></div>",
+      "css": ".ds-tile { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; position: relative; width: 168px; height: 116px; padding: 12px; border-radius: 10px; background: var(--card, #232329); border: 1px solid var(--line, #2e2e36); color: var(--text, #f4f4f5); display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: border-color .12s, background-color .12s; } .ds-tile:hover { border-color: var(--line-strong, #3d3d47); background: var(--hover, #29292f); } .ds-tile:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; } .ds-tile h3 { margin: 0; padding-right: 22px; font-size: 13px; line-height: 18px; font-weight: 600; } .ds-star { position: absolute; top: 8px; right: 6px; border: 0; background: none; color: var(--faint, #8b8b95); padding: 4px; border-radius: 6px; display: grid; cursor: pointer; } .ds-star:hover { color: var(--text, #f4f4f5); background: var(--line, #2e2e36); } .ds-star svg { width: 14px; height: 14px; } .ds-row { display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--faint, #8b8b95); } .ds-pb { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; color: var(--text, #f4f4f5); background: color-mix(in srgb, var(--c) 28%, var(--hover, #29292f)); border: 1px solid color-mix(in srgb, var(--c) 40%, var(--line, #2e2e36)); } .ds-pb svg { width: 14px; height: 14px; }"
+    },
+    {
+      "name": "Sound Tile, playing",
+      "kind": "custom",
+      "refersTo": "sound-tile-playing",
+      "description": "Signature state: violet wash, solid disc, readout and a bottom progress sweep.",
+      "html": "<div class=\"ds-tile-p\"><h3>FAAAH</h3><div class=\"ds-row\"><span class=\"ds-pb\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 5v14M16 5v14\"/></svg></span><span>0:01 / 0:02</span></div><i class=\"ds-line\"></i></div>",
+      "css": ".ds-tile-p { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; position: relative; overflow: hidden; width: 168px; height: 116px; padding: 12px; border-radius: 10px; border: 1px solid var(--accent, #8b5cf6); background: linear-gradient(0deg, var(--accent-soft, rgba(139,92,246,.14)), var(--accent-soft, rgba(139,92,246,.14))), var(--card, #232329); color: var(--text, #f4f4f5); display: flex; flex-direction: column; justify-content: space-between; } .ds-tile-p h3 { margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; } .ds-tile-p .ds-row { display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--accent-text, #c4b5fd); } .ds-tile-p .ds-pb { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--accent, #8b5cf6); color: #fff; } .ds-tile-p .ds-pb svg { width: 14px; height: 14px; } .ds-line { position: absolute; left: 0; bottom: 0; height: 3px; width: 55%; background: var(--accent, #8b5cf6); }"
+    },
+    {
+      "name": "Voice Mode Card",
+      "kind": "chip",
+      "refersTo": "mode-card-active",
+      "description": "One of three voice modes; active card carries violet border, wash and check.",
+      "html": "<div class=\"ds-modes\"><button class=\"ds-mode\" aria-pressed=\"false\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 15c2-6 4-6 6 0s4 6 6 0 4-6 6 0\"/></svg><span class=\"ds-n\">Normal</span><kbd class=\"ds-kbd\">Alt+F1</kbd></button><button class=\"ds-mode\" aria-pressed=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"8\" width=\"16\" height=\"11\" rx=\"3\"/><path d=\"M12 4v4M9 13h.01M15 13h.01\"/></svg><span class=\"ds-n\">Robô</span><kbd class=\"ds-kbd\">Alt+F2</kbd></button></div>",
+      "css": ".ds-kbd { font: 500 11px/16px Inter, sans-serif; font-feature-settings: 'tnum' 1; color: var(--muted, #a1a1aa); background: var(--bg, #16161a); border: 1px solid var(--line, #2e2e36); border-radius: 6px; padding: 1px 6px; white-space: nowrap; } .ds-modes { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-feature-settings: 'tnum' 1, 'cv11' 1; display: grid; grid-template-columns: repeat(2, 92px); gap: 8px; } .ds-mode { height: 88px; border-radius: 10px; border: 1px solid var(--line, #2e2e36); background: var(--card, #232329); padding: 10px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; color: var(--muted, #a1a1aa); cursor: pointer; font: inherit; } .ds-mode:hover { border-color: var(--line-strong, #3d3d47); background: var(--hover, #29292f); } .ds-mode:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; } .ds-n { font-size: 13px; font-weight: 600; color: var(--text, #f4f4f5); } .ds-mode[aria-pressed=true] { border-color: var(--accent, #8b5cf6); background: var(--accent-soft, rgba(139,92,246,.14)); color: var(--accent, #8b5cf6); } .ds-mode[aria-pressed=true] .ds-kbd { color: var(--accent-text, #c4b5fd); border-color: var(--accent-line, rgba(139,92,246,.42)); background: transparent; }"
+    },
+    {
+      "name": "Switch",
+      "kind": "input",
+      "refersTo": "switch-on",
+      "description": "32×18 toggle; violet when on.",
+      "html": "<div class=\"ds-toggles\"><button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\" aria-label=\"Ouvir efeitos\"></button><button class=\"ds-switch\" role=\"switch\" aria-checked=\"false\" aria-label=\"Ouvir minha voz\"></button></div>",
+      "css": ".ds-toggles { display: flex; gap: 12px; } .ds-switch { width: 32px; height: 18px; border-radius: 9px; background: var(--control-off, #4a4a55); position: relative; border: 0; padding: 0; cursor: pointer; transition: background-color .15s; } .ds-switch::after { content: ''; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: #d4d4d8; transition: left .15s, background-color .15s; } .ds-switch[aria-checked=true] { background: var(--accent, #8b5cf6); } .ds-switch[aria-checked=true]::after { left: 16px; background: #fff; } .ds-switch:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Kbd Chips",
+      "kind": "chip",
+      "refersTo": "kbd-chip",
+      "description": "Bound hotkey chip and the dashed unbound '+' chip.",
+      "html": "<span class=\"ds-kbds\"><kbd class=\"ds-kbd\">Alt+2</kbd><button class=\"ds-kbd-add\" aria-label=\"Definir atalho\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></button></span>",
+      "css": ".ds-kbd { font: 500 11px/16px Inter, sans-serif; font-feature-settings: 'tnum' 1; color: var(--muted, #a1a1aa); background: var(--bg, #16161a); border: 1px solid var(--line, #2e2e36); border-radius: 6px; padding: 1px 6px; white-space: nowrap; } .ds-kbds { display: inline-flex; gap: 8px; align-items: center; } .ds-kbd-add { display: grid; place-items: center; width: 22px; height: 20px; padding: 0; border: 1px dashed var(--line-strong, #3d3d47); border-radius: 6px; background: none; color: var(--muted, #a1a1aa); cursor: pointer; } .ds-kbd-add:hover { color: var(--text, #f4f4f5); border-color: var(--faint, #8b8b95); } .ds-kbd-add:focus-visible { outline: 2px solid var(--accent, #8b5cf6); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Straight-Played Console",
+    "overview": "SFX Board is the category standard for a soundboard and voice changer, played without irony: a left rail of navigation and favourites, a central grid you search live, a persistent right panel for the voice. It sits on the same shelf as Discord, Voicemod and Spotify desktop. It does that through neutrality rather than theatre: four close zinc greys stacked by tone, 1px rules, one violet that always means \"this is selected / this is playing / this is the action\", and a keyboard chip next to every hotkey-bound action.\n\nDensity is that of a working desktop app at 14px: 36px nav rows, 32px buttons, 116px sound tiles in an auto-fill grid, 8 to 12px gaps. Polish comes from alignment, complete states (hover, playing, loading, failed, capturing, empty, skeleton) and keyboard flow, not from ornament. The window is dark only and starts at 960×640.\n\nThe direction refuses themed costumes (no \"DJ booth\", no \"retro radio\") and the neon-gamer glow the category drifts to. Those refusals are user-confirmed: the user chose this direction on 2026-12-18 over the themed alternatives.",
+    "keyCharacteristics": [
+      "Dark only; tonal layering of zinc greys, no resting shadows.",
+      "One violet accent (#8b5cf6) reserved for selection, playback and the primary action.",
+      "Inter at 14px with tabular figures everywhere.",
+      "1.5px stroke line icons at 16px, drawn from one inline sprite.",
+      "A visible kbd chip for every hotkey; a dashed \"+\" chip where none is bound yet.",
+      "A single linear progress sweep is the only content motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Violet Rule",
+        "body": "Violet means exactly one of: selected, playing, primary action, focus. Never use it for decoration, for headings or for an idle state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Means Stop Rule",
+        "body": "Red appears only on the stop-all action, clipping and errors. A destructive-looking colour on anything else teaches the user to fear the wrong button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Content Tint Rule",
+        "body": "Colour from MyInstants touches only the play disc, and only as a 28% mix. The tile itself stays Tile Grey so the grid reads as one surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Every number in the UI uses tabular figures and sits in a fixed-width slot (dB readout 48px, volume value 44px). Live values must never shift their neighbours.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label-Is-For-Clusters Rule",
+        "body": "The uppercase tracked label names a group of controls inside a rail or a table column. It never sits above a view headline as a kicker.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-At-Rest Rule",
+        "body": "No resting surface casts a shadow. If something needs to separate, step it one grey up and give it a hairline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep violet (#8b5cf6) to selection, playback, the primary action and focus (The One Violet Rule).",
+      "**Do** separate surfaces by stepping the grey ladder (#16161a → #1c1c21 → #232329 → #29292f) and adding a 1px #2e2e36 hairline.",
+      "**Do** show a kbd chip next to every action that has a hotkey, and a dashed \"+\" chip where one can be bound.",
+      "**Do** give every live number tabular figures and a fixed-width slot.",
+      "**Do** draw icons as 1.5px-stroke line glyphs at 16px from the inline sprite; fill only play, stop and bolt.",
+      "**Do** design every state of a tile or row: hover, playing, loading, failed, empty, skeleton, capturing.",
+      "**Do** wrap wide tables in a `scroll-x` scroller so the horizontal scrollbar stays visible.",
+      "**Do** self-host fonts and assets; the Tauri webview allows only local sources."
+    ],
+    "donts": [
+      "**Don't** add themed costumes (DJ booth, cassette, retro radio) or neon-gamer glow, bloom or gradients on accent elements.",
+      "**Don't** use red for anything but stop-all, clipping and errors.",
+      "**Don't** cast shadows on resting surfaces. Only the toast, the slider thumb and focus halos carry shadows.",
+      "**Don't** let MyInstants colours spread beyond the play disc.",
+      "**Don't** add a light theme or a second accent hue.",
+      "**Don't** animate anything for its own sake. Progress is the one sweep; everything else is a 150ms-or-less state change.",
+      "**Don't** put an uppercase tracked label above a view headline as a kicker."
+    ]
+  }
+}

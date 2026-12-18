@@ -1,0 +1,70 @@
+name: release
+
+# Gera os instaladores e cria um release (rascunho) no GitHub ao publicar uma tag v*.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: windows-latest
+            args: ""
+          - platform: macos-latest
+            args: "--target universal-apple-darwin"
+          - platform: ubuntu-22.04
+            args: ""
+    runs-on: ${{ matrix.platform }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.platform == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Linux deps
+        if: matrix.platform == 'ubuntu-22.04'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libasound2-dev libpulse-dev libxdo-dev
+
+      - name: VB-CABLE (embutido no instalador do Windows)
+        if: matrix.platform == 'windows-latest'
+        shell: pwsh
+        run: |
+          Invoke-WebRequest -Uri "https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack45.zip" -OutFile vbcable.zip
+          Expand-Archive vbcable.zip -DestinationPath src-tauri/vbcable -Force
+          Get-ChildItem src-tauri/vbcable | Select-Object -First 5
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tauriScript: npx --yes @tauri-apps/cli@^2
+          projectPath: .
+          tagName: ${{ github.ref_type == 'tag' && github.ref_name || 'v__VERSION__' }}
+          releaseName: "SFX Board ${{ github.ref_type == 'tag' && github.ref_name || 'v__VERSION__' }}"
+          releaseBody: |
+            **Windows:** baixe o `.exe` (o instalador oferece instalar o VB-CABLE, o microfone virtual).
+            **macOS:** baixe o `.dmg` e instale o [BlackHole 2ch](https://existential.audio/blackhole/).
+            **Linux:** `.deb` ou `.AppImage`; o app cria o microfone virtual sozinho (PulseAudio/PipeWire).
+
+            VB-CABLE é donationware da VB-Audio Software — https://vb-cable.com
+          releaseDraft: true
+          prerelease: false
+          args: ${{ matrix.args }}

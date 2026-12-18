@@ -1,0 +1,14 @@
+{
+  "bundle": {
+    "resources": {
+      "vbcable/": "vbcable/"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "perMachine",
+        "languages": ["PortugueseBR", "English"],
+        "installerHooks": "windows/hooks.nsh"
+      }
+    }
+  }
+}

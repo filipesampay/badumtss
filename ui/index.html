@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SFX Board</title>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 4v16M15 8v8M19 11v2"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+<symbol id="i-kb" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></symbol>
+<symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 12h1.5M8 9v6M12 6v12M16 9v6M19.5 12H20"/></symbol>
+<symbol id="i-sine" viewBox="0 0 24 24"><path d="M3 15c2-6 4-6 6 0s4 6 6 0 4-6 6 0"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+</defs></svg>
+
+<div class="app">
+  <aside class="nav" aria-label="Navegação">
+    <div class="brand"><svg class="i"><use href="#i-wave"/></svg>SFX Board<small>v0.1</small></div>
+    <button class="nav-item" data-view="board" aria-current="page"><svg class="i"><use href="#i-grid"/></svg>Soundboard</button>
+    <button class="nav-item" data-view="keys"><svg class="i"><use href="#i-kb"/></svg>Atalhos<span class="count" id="keys-count"></span></button>
+    <button class="nav-item" data-view="settings"><svg class="i"><use href="#i-gear"/></svg>Configurações</button>
+    <div class="section-head"><span class="label">Meus sons</span></div>
+    <div class="favs" id="favs"></div>
+    <div class="nav-foot" id="nav-foot"><svg class="i"><use href="#i-kb"/></svg><span>Atalhos globais ativos</span></div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <button class="route" id="route" title="Abrir configurações de áudio"><span class="dot" id="route-dot"></span><span id="route-text">Carregando…</span></button>
+      <div class="vr"></div>
+      <div class="meter" title="Nível do microfone"><svg class="i"><use href="#i-mic"/></svg><div class="seg" id="seg"></div><span class="db" id="db">—</span></div>
+      <button class="btn stop" id="stop-all"><svg class="i fill"><use href="#i-stop"/></svg>Parar tudo<kbd id="stop-kbd"></kbd></button>
+      <button class="btn icon" data-view="settings" title="Configurações" aria-label="Configurações"><svg class="i"><use href="#i-gear"/></svg></button>
+    </header>
+
+    <section class="view" id="view-board">
+      <div class="banner" id="setup-banner" hidden>
+        <svg class="i"><use href="#i-alert"/></svg>
+        <span>Falta o microfone virtual. Sem ele, ninguém na chamada ouve os efeitos.</span>
+        <button class="btn" data-view="settings">Configurar</button>
+      </div>
+      <div class="head"><h1>Soundboard</h1><p>Sons ao vivo do MyInstants · clique para tocar na chamada</p></div>
+      <div class="search">
+        <label class="field">
+          <svg class="i"><use href="#i-search"/></svg>
+          <input id="q" type="search" placeholder="Buscar sons no MyInstants" autocomplete="off" spellcheck="false" aria-label="Buscar sons">
+          <button class="clear" id="q-clear" aria-label="Limpar busca" hidden><svg class="i"><use href="#i-x"/></svg></button>
+          <kbd id="k-search">Ctrl+K</kbd>
+        </label>
+        <div class="hint" id="hint" aria-live="polite"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="more" id="more" hidden><button class="btn" id="more-btn">Carregar mais</button></div>
+    </section>
+
+    <section class="view" id="view-keys" hidden>
+      <div class="head"><h1>Atalhos</h1><p>Funcionam mesmo com o app minimizado ou atrás do jogo</p></div>
+      <div class="card scroll-x" style="overflow-x:auto"><table class="table" id="keys-table"></table></div>
+      <p class="fine">Prefira combinações com Ctrl, Alt ou Shift: um atalho global “prende” a tecla e ela deixa de funcionar nos outros apps. No Linux, atalhos globais funcionam só no X11 (não no Wayland).</p>
+    </section>
+
+    <section class="view" id="view-settings" hidden>
+      <div class="head"><h1>Configurações</h1></div>
+      <div class="settings">
+        <div class="card" id="setup-card"></div>
+        <div class="card">
+          <h2>Dispositivos de áudio</h2>
+          <div class="form-row"><label for="sel-in">Microfone<small>Sua voz de verdade</small></label><select id="sel-in"></select></div>
+          <div class="form-row"><label for="sel-out">Saída para a chamada<small>O cabo / microfone virtual</small></label><select id="sel-out"></select></div>
+          <div class="form-row"><label for="sel-mon">Monitor<small>Seus fones, para ouvir os efeitos</small></label><select id="sel-mon"></select></div>
+          <ul class="status-list" id="status-list"></ul>
+          <div class="actions-row"><button class="btn" id="refresh-dev">Atualizar lista</button><button class="btn primary" id="apply-dev">Aplicar</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="voice" aria-label="Voz">
+    <div class="panel-head"><h2>Voz</h2><button class="switch" id="voice-on" role="switch" aria-checked="false" aria-label="Efeito de voz"></button></div>
+    <div class="modes" id="modes"></div>
+    <div class="group" id="params"></div>
+    <div class="hr"></div>
+    <div class="group"><span class="label">Volumes</span>
+      <div class="vol"><label for="v-mic">Mic</label><input id="v-mic" type="range" min="0" max="150" step="1"><b id="v-mic-o"></b></div>
+      <div class="vol"><label for="v-sfx">Efeitos</label><input id="v-sfx" type="range" min="0" max="150" step="1"><b id="v-sfx-o"></b></div>
+      <div class="vol"><label for="v-mon">Monitor</label><input id="v-mon" type="range" min="0" max="150" step="1"><b id="v-mon-o"></b></div>
+    </div>
+    <div class="hr"></div>
+    <div class="group" style="gap:4px"><span class="label" style="margin-bottom:4px">Retorno</span>
+      <div class="toggle"><span id="lbl-msfx">Ouvir efeitos</span><button class="switch" id="t-msfx" role="switch" aria-labelledby="lbl-msfx"></button></div>
+      <div class="toggle"><span id="lbl-mvoice">Ouvir minha voz</span><button class="switch" id="t-mvoice" role="switch" aria-labelledby="lbl-mvoice"></button></div>
+    </div>
+    <div class="last" id="last" aria-live="polite"><svg class="i fill"><use href="#i-bolt"/></svg><span id="last-text">Nenhum atalho disparado ainda</span></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
